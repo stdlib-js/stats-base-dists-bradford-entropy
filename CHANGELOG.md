@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-11)
+## Unreleased (2026-12-29)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`7c3fd03`](https://github.com/stdlib-js/stdlib/commit/7c3fd03b67d022ebe6e3b1e7e805ece0c73a45e6) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bradford/entropy` [(#18011)](https://github.com/stdlib-js/stdlib/pull/18011) _(by Raj Prakash)_
 -   [`bb0b30f`](https://github.com/stdlib-js/stdlib/commit/bb0b30f7dc1b987aa49888c194d2b9d6812b824f) - **test:** migrate `stats/base/dists/bradford/entropy` to ULP-based assertions [(#15294)](https://github.com/stdlib-js/stdlib/pull/15294) _(by Philipp Burckhardt)_
 -   [`112dcfc`](https://github.com/stdlib-js/stdlib/commit/112dcfcf5333be07ec3986193a011220762a0591) - **docs:** fix string interpolation and missing JSDoc annotations [(#13284)](https://github.com/stdlib-js/stdlib/pull/13284) _(by Philipp Burckhardt)_
 -   [`ca49ceb`](https://github.com/stdlib-js/stdlib/commit/ca49ceb1e17979e0ecb77bc50dedd14b7515b46f) - **refactor:** rename internal variable [(#13167)](https://github.com/stdlib-js/stdlib/pull/13167) _(by Philipp Burckhardt)_
@@ -27,9 +28,10 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Philipp Burckhardt
+-   Raj Prakash
 -   Vishal Gaikwad
 
 </section>
